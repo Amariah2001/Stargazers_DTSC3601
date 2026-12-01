@@ -1,0 +1,12 @@
+dt,actual_coverage,predicted_coverage
+2026-12-01 18:00:00,clear,partly_cloudy
+2026-12-01 19:00:00,clear,overcast
+2026-12-01 20:00:00,clear,overcast
+2026-12-01 21:00:00,clear,overcast
+2026-12-01 22:00:00,clear,overcast
+2026-12-01 23:00:00,clear,partly_cloudy
+2026-12-02 00:00:00,clear,partly_cloudy
+2026-12-02 01:00:00,partly_cloudy,partly_cloudy
+2026-12-02 02:00:00,partly_cloudy,overcast
+2026-12-02 03:00:00,partly_cloudy,overcast
+2026-12-02 04:00:00,overcast,overcast

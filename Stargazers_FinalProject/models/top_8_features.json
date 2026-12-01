@@ -1,0 +1,10 @@
+[
+  "humidity",
+  "temp",
+  "feels_like",
+  "dew_point",
+  "wind_deg",
+  "wind_speed",
+  "pressure",
+  "uvi"
+]
