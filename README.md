@@ -14,9 +14,8 @@
 <h3> Tools to get you started!</h3>
 <p> 
   <ul>
-<li>Python 3.10+ (Pandas, NumPy, Scikit-Learn, Requests)</li>
-<li>AWS CLI configured with S3 bucket read/write access</li>
-<li>Possibly an API token </li> 
+<li>Python 3.12.1 (Pandas, NumPy, Scikit-Learn, Requests)</li>
+<li>Amazon Web Service Account (AWS)</li>
   </ul>
 </p>
 
