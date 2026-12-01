@@ -11,10 +11,13 @@
 <p> Our project is the Stargazing Quality Predictor, which will use a combination of humidity, temperature, and visibility to determine the most likely quality of stargazing the next night. The project is useful because it will help anyone from an amateur level to possibly experts determine if the next night is a good night to stargaze or not. This can reduce near-misses of seeing an astrological event occurring, and gives people time to plan, if needed. Our goal is to inspire more people to step outside and look at the stars without the guesswork. &#127775;
 </p>
 
-<h3> Tools to get you started!</h3>
+<h3> What does the code do? </h3>
+<p> The code takes the top 8 features that are deemed most important in determining the stargazing quality from each day and spits out a percentage of how good it would be go to outside and see the stars. </p>
+
+<h3> Tools to get you started! </h3>
 <p> 
   <ul>
-<li>Python 3.12.1 (Pandas, NumPy, Scikit-Learn, Requests)</li>
+<li>Python 3.12.1 (Pandas, NumPy, Scikit-Learn, Requests, boto3, etc.)</li>
 <li>Amazon Web Service Account (AWS)</li>
   </ul>
 </p>
@@ -23,7 +26,8 @@
 
 ```
 # installing libraries onto your computer (just in case)
-pip install requests pandas boto3 scikit-learn xgboost numpy json
+pip install requests pandas boto3 scikit-learn xgboost<2.1 numpy json
+%run stargazing_predictor.py --bucket-name dtsc3601-stargazing --prefix raw-data/ --lead-hours 6
 ```
 
 <h3> Need Help? Submit to our Forum! &#127773; </h3>
@@ -42,8 +46,6 @@ You can also submit questions and concerns via email through! Please see the for
 <p>
   <b> Open Database License (ODBL). </b><br> 
   <ul>
-  <li><a href="https://opendatacommons.org/licenses/odbl/summary/"> Summary of Open Database License (Human-Readable)</a> </li> <br>
-  <li><a href="https://www.cmu.edu/cttec/forms/opensourcelicensegridv1.pdf"> Carnegie Mellon University Open-Source License Comparisons</a> </li> <br>
   <li><a href="https://openweathermap.org/full-price#licenses"> OpenWeatherMap License Agreement </a></li>
   </ul>
 </p> <br>
