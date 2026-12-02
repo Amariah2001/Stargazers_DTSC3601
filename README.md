@@ -38,7 +38,7 @@ You can also submit questions and concerns via email through! Please see the for
 
 <h3> Contributions </h3>
 <p>
-  <b> Contributors: Amariah Robinson, Peyton Hamorsky, Jenifer Roque-Martinez, and Kashika Chaudhary
+  <b> Contributors: </b> Amariah Robinson, Peyton Hamorsky, Jenifer Roque-Martinez, and Kashika Chaudhary <br>
   Based on our license agreement (OBDL), all works from this company have been publicly accessible in following of the license agreement. We are allowing anyone to use our code and make contributions, suggestions, and comments for any possible changes that can overall improve the quality and efficiency of our project, as long as OpenWeatherMap is attributed to their workings, per the OBDL license. More on the licensing regulations down below. <br>
    &#127775; Note: Please be as detailed as possible when submitting your contributions as we will decide if the overall contribution is probable for our project.
 </p>
